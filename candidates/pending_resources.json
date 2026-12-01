@@ -22880,6 +22880,49 @@
         "security-tools",
         "web-security"
       ]
+    },
+    {
+      "ID": "mcp-ad4075ba",
+      "DisplayName": "LobsterAI",
+      "DisplayName_ZH": "LobsterAI",
+      "Category": "mcp-servers",
+      "SubCategory": "general",
+      "PrimaryLink": "https://github.com/netease-youdao/LobsterAI",
+      "SecondaryLink": "https://lobsterai.youdao.com",
+      "Author": "netease-youdao",
+      "AuthorProfile": "https://github.com/netease-youdao",
+      "IsActive": "TRUE",
+      "DateAdded": "2026/12/01",
+      "LastModified": "2026/12/01",
+      "LastChecked": "2026/12/01",
+      "License": "MIT",
+      "Description": "Open-source, local-first desktop AI agent powered by DeepSeek Harness (DSH) — native Office editing, browser & computer use, multi-agent, MCP, plugins & scheduled tasks, controllable via WeChat, We...",
+      "Description_ZH": "",
+      "Tags_ZH": "",
+      "IsPinned": "FALSE",
+      "Section": "community",
+      "_source": "github-discovery",
+      "_discovered_at": "2026-12-01T19:00:37.024173",
+      "_status": "pending",
+      "_relevance_score": 35,
+      "_stars": 6231,
+      "_language": "TypeScript",
+      "_topics": [
+        "ai-agents",
+        "ai-assistants",
+        "automations",
+        "autonomous-agents-",
+        "browser-automation",
+        "computer-use",
+        "deepseek-harness",
+        "desktop-apps",
+        "dsh",
+        "llms",
+        "local-first",
+        "model-context-protocol",
+        "multi-agent",
+        "typescript"
+      ]
     }
   ]
 }

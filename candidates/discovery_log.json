@@ -1,6 +1,6 @@
 {
   "_comment": "资源发现日志 / Resource discovery log",
-  "last_run": "2026-12-01T19:00:37.041380",
+  "last_run": "2026-12-07T11:17:24.271067",
   "discovered_repos": [
     {
       "full_name": "centminmod/my-claude-code-setup",
@@ -3007,11 +3007,23 @@
       "url": "https://github.com/netease-youdao/LobsterAI",
       "discovered_at": "2026-12-01T19:00:37.041367",
       "relevance_score": 35
+    },
+    {
+      "full_name": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+      "url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+      "discovered_at": "2026-12-07T11:17:24.254744",
+      "relevance_score": 95
+    },
+    {
+      "full_name": "INK-Q/agy-fast",
+      "url": "https://github.com/INK-Q/agy-fast",
+      "discovered_at": "2026-12-07T11:17:24.271052",
+      "relevance_score": 45
     }
   ],
   "stats": {
-    "total_discovered": 501,
-    "total_added": 501,
+    "total_discovered": 503,
+    "total_added": 503,
     "total_skipped": 0
   }
 }

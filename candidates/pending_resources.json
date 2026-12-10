@@ -23070,6 +23070,34 @@
         "vibe-coding",
         "webgl"
       ]
+    },
+    {
+      "ID": "skill-1a92f63b",
+      "DisplayName": "security-audit-skill",
+      "DisplayName_ZH": "security-audit-skill",
+      "Category": "skills",
+      "SubCategory": "general",
+      "PrimaryLink": "https://github.com/cloudflare/security-audit-skill",
+      "SecondaryLink": "",
+      "Author": "cloudflare",
+      "AuthorProfile": "https://github.com/cloudflare",
+      "IsActive": "TRUE",
+      "DateAdded": "2026/12/10",
+      "LastModified": "2026/12/10",
+      "LastChecked": "2026/12/10",
+      "License": "MIT",
+      "Description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "Description_ZH": "",
+      "Tags_ZH": "",
+      "IsPinned": "FALSE",
+      "Section": "community",
+      "_source": "github-discovery",
+      "_discovered_at": "2026-12-10T16:41:49.035636",
+      "_status": "pending",
+      "_relevance_score": 25,
+      "_stars": 84099,
+      "_language": "JavaScript",
+      "_topics": []
     }
   ]
 }

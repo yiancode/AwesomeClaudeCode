@@ -23144,6 +23144,39 @@
         "understandcode",
         "vibe-coding"
       ]
+    },
+    {
+      "ID": "tool-01e1492f",
+      "DisplayName": "anthropic-sdk-erlang",
+      "DisplayName_ZH": "anthropic-sdk-erlang",
+      "Category": "tooling",
+      "SubCategory": "general",
+      "PrimaryLink": "https://github.com/scalicon/anthropic-sdk-erlang",
+      "SecondaryLink": "https://scalicon.github.io/anthropic-erlang/sdk/latest",
+      "Author": "scalicon",
+      "AuthorProfile": "https://github.com/scalicon",
+      "IsActive": "TRUE",
+      "DateAdded": "2026/12/18",
+      "LastModified": "2026/12/18",
+      "LastChecked": "2026/12/18",
+      "License": "Apache-2.0",
+      "Description": "Anthropic Erlang SDK: a native Erlang/OTP SDK for the Anthropic Claude API, featuring Messages API, streaming, tool calling, and multimodal capabilities. Build AI agents, chatbots, LLM integrations...",
+      "Description_ZH": "",
+      "Tags_ZH": "",
+      "IsPinned": "FALSE",
+      "Section": "community",
+      "_source": "github-discovery",
+      "_discovered_at": "2026-12-18T07:58:24.193951",
+      "_status": "pending",
+      "_relevance_score": 55,
+      "_stars": 7,
+      "_language": "Erlang",
+      "_topics": [
+        "anthropic",
+        "anthropic-sdk",
+        "erlang-otp",
+        "sdk"
+      ]
     }
   ]
 }

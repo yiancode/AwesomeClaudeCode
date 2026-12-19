@@ -23177,6 +23177,51 @@
         "erlang-otp",
         "sdk"
       ]
+    },
+    {
+      "ID": "mcp-5eb949df",
+      "DisplayName": "api-anything",
+      "DisplayName_ZH": "api-anything",
+      "Category": "mcp-servers",
+      "SubCategory": "general",
+      "PrimaryLink": "https://github.com/goodnight000/api-anything",
+      "SecondaryLink": "https://apianything.sh",
+      "Author": "goodnight000",
+      "AuthorProfile": "https://github.com/goodnight000",
+      "IsActive": "TRUE",
+      "DateAdded": "2026/12/19",
+      "LastModified": "2026/12/19",
+      "LastChecked": "2026/12/19",
+      "License": "MIT",
+      "Description": "Turn any website into an API your agent can call. Learns from the site's own frontend, heals itself when the site changes.",
+      "Description_ZH": "",
+      "Tags_ZH": "",
+      "IsPinned": "FALSE",
+      "Section": "community",
+      "_source": "github-discovery",
+      "_discovered_at": "2026-12-19T07:41:27.732511",
+      "_status": "pending",
+      "_relevance_score": 35,
+      "_stars": 4544,
+      "_language": "TypeScript",
+      "_topics": [
+        "agent-tools",
+        "ai-agents",
+        "api",
+        "browser-automation",
+        "claude-code",
+        "cli",
+        "codex",
+        "cursor",
+        "gemini-cli-extension",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "reverse-engineering",
+        "self-healing",
+        "typescript",
+        "web-scraping"
+      ]
     }
   ]
 }

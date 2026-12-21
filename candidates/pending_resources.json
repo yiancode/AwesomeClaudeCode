@@ -23222,6 +23222,50 @@
         "typescript",
         "web-scraping"
       ]
+    },
+    {
+      "ID": "mcp-5c50b8e7",
+      "DisplayName": "f-ck_data_brokers",
+      "DisplayName_ZH": "f-ck_data_brokers",
+      "Category": "mcp-servers",
+      "SubCategory": "general",
+      "PrimaryLink": "https://github.com/gary23w/f-ck_data_brokers",
+      "SecondaryLink": "https://databrokers.dev",
+      "Author": "gary23w",
+      "AuthorProfile": "https://github.com/gary23w",
+      "IsActive": "TRUE",
+      "DateAdded": "2026/12/21",
+      "LastModified": "2026/12/21",
+      "LastChecked": "2026/12/21",
+      "License": "MIT",
+      "Description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "Description_ZH": "",
+      "Tags_ZH": "",
+      "IsPinned": "FALSE",
+      "Section": "community",
+      "_source": "github-discovery",
+      "_discovered_at": "2026-12-21T08:41:50.295704",
+      "_status": "pending",
+      "_relevance_score": 35,
+      "_stars": 11089,
+      "_language": "Python",
+      "_topics": [
+        "ccpa",
+        "cli",
+        "data-brokers",
+        "data-deletion",
+        "gdpr",
+        "lgpd",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "opt-out",
+        "personal-data",
+        "pipeda",
+        "privacy",
+        "privacy-tools",
+        "python"
+      ]
     }
   ]
 }

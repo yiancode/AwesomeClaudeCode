@@ -157,6 +157,7 @@
 - **[microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp)** by [microsoft](https://github.com/microsoft) - Official Microsoft Playwright MCP server, enabling LLMs to interact with web pages through structured accessibility snapshots
 - **[sim-xia/blind-auditor](https://github.com/Sim-xia/Blind-Auditor)** by [sim-xia](https://github.com/sim-xia) - 🐍 🏠 🍎 🪟 🐧 A zero-cost MCP server that forces AI to self-correct generation messages using prompt injection, independent self-audition and context isolation.
 - **[sonirico/mcp-shell](https://github.com/sonirico/mcp-shell)** by [sonirico](https://github.com/sonirico) - 🏎️ 🏠 🍎 🪟 🐧 Give hands to AI. MCP server to run shell commands securely, auditably, and on demand on isolated environments like docker.
+- **[IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp)** by [IMBAwallet](https://imbawallet.com) - MIT 开源预付消费 MCP 服务器与 Claude Code 插件（无密钥文档 `https://imbawallet.com/mcp/docs` + Ed25519 预付消费 `https://imbawallet.com/mcp/spend`），支持虚拟 Visa/Mastercard 卡、150+ 国家 eSIM 与 20,000+ 礼品卡，零加密提现端点
 
 
 ## 📦 开源项目

@@ -177,6 +177,7 @@
 - **[Context7 文档](https://context7.com/answerdotai/claudette)** by [Context7](https://context7.com) - Context7 文档 的镜像和文档
 - **[MCP Think Tool](https://github.com/cgize/claude-mcp-think-tool)** by [cgize](https://github.com/cgize) `MIT` - Claude Desktop 思考工具
 - **[Context7 文档](https://context7.com/cgize/claude-mcp-think-tool)** by [Context7](https://context7.com) - Context7 文档 的镜像和文档
+- **[claude-kk](https://github.com/kk43994/claude-kk)** by [kk43994](https://github.com/kk43994) `MIT` - Claude Code 一键桌面配置客户端：安装、登录、开始构建
 
 
 ## 🌐 生态系统

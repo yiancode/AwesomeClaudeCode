@@ -1,6 +1,6 @@
 {
   "_comment": "资源发现日志 / Resource discovery log",
-  "last_run": "2026-12-27T08:35:04.123711",
+  "last_run": "2026-12-28T09:37:04.995304",
   "discovered_repos": [
     {
       "full_name": "centminmod/my-claude-code-setup",
@@ -3073,11 +3073,23 @@
       "url": "https://github.com/rattle-anthropic/rattle-anthropic",
       "discovered_at": "2026-12-27T08:35:04.123701",
       "relevance_score": 25
+    },
+    {
+      "full_name": "Albert-Weasker/niubigeo",
+      "url": "https://github.com/Albert-Weasker/niubigeo",
+      "discovered_at": "2026-12-28T09:37:04.977946",
+      "relevance_score": 45
+    },
+    {
+      "full_name": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "discovered_at": "2026-12-28T09:37:04.995296",
+      "relevance_score": 35
     }
   ],
   "stats": {
-    "total_discovered": 512,
-    "total_added": 512,
+    "total_discovered": 514,
+    "total_added": 514,
     "total_skipped": 0
   }
 }

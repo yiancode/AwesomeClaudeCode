@@ -1,6 +1,6 @@
 {
   "_comment": "资源发现日志 / Resource discovery log",
-  "last_run": "2026-12-28T09:37:04.995304",
+  "last_run": "2026-12-30T09:11:20.776775",
   "discovered_repos": [
     {
       "full_name": "centminmod/my-claude-code-setup",
@@ -3085,11 +3085,23 @@
       "url": "https://github.com/BaaRai/ARTEX",
       "discovered_at": "2026-12-28T09:37:04.995296",
       "relevance_score": 35
+    },
+    {
+      "full_name": "Jian-app-90/anthropic-sdk",
+      "url": "https://github.com/Jian-app-90/anthropic-sdk",
+      "discovered_at": "2026-12-30T09:11:20.749483",
+      "relevance_score": 60
+    },
+    {
+      "full_name": "LiteLoaderCC/LiteloaderCC",
+      "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+      "discovered_at": "2026-12-30T09:11:20.776768",
+      "relevance_score": 55
     }
   ],
   "stats": {
-    "total_discovered": 514,
-    "total_added": 514,
+    "total_discovered": 516,
+    "total_added": 516,
     "total_skipped": 0
   }
 }

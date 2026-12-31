@@ -23571,6 +23571,46 @@
         "network-security",
         "reverse-enginnering"
       ]
+    },
+    {
+      "ID": "eco-0b7e73ee",
+      "DisplayName": "dsh-Go",
+      "DisplayName_ZH": "dsh-Go",
+      "Category": "ecosystem",
+      "SubCategory": "general",
+      "PrimaryLink": "https://github.com/ccch1mneyyy/dsh-Go",
+      "SecondaryLink": "go.chimneys.ai",
+      "Author": "ccch1mneyyy",
+      "AuthorProfile": "https://github.com/ccch1mneyyy",
+      "IsActive": "TRUE",
+      "DateAdded": "2026/12/31",
+      "LastModified": "2026/12/31",
+      "LastChecked": "2026/12/31",
+      "License": "AGPL-3.0",
+      "Description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "Description_ZH": "",
+      "Tags_ZH": "",
+      "IsPinned": "FALSE",
+      "Section": "community",
+      "_source": "github-discovery",
+      "_discovered_at": "2026-12-31T09:10:36.719700",
+      "_status": "pending",
+      "_relevance_score": 35,
+      "_stars": 86608,
+      "_language": "Dart",
+      "_topics": [
+        "ai-agent",
+        "android",
+        "android-app",
+        "coding-agent",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "dsh-tui",
+        "flutter",
+        "llm"
+      ]
     }
   ]
 }

@@ -169,6 +169,7 @@
 ### 通用
 *General*
 
+- **[Alook](https://alook.ai/claude-group-chat)** by [alookai](https://github.com/alookai/alook) - Alook (alook.ai): open-source multiplayer AI team chat for teams, clients & local agents，免人头席位税多人共享本机 Claude Code。
 - **[Claude Code Go](https://github.com/lancekrogers/claude-code-go)** by [lancekrogers](https://github.com/lancekrogers) `MIT` - Go 语言的 Claude Code 实现
 - **[Context7 文档](https://context7.com/lancekrogers/claude-code-go)** by [Context7](https://context7.com) - Context7 文档 的镜像和文档
 - **[Claude Code 模板](https://github.com/davila7/claude-code-templates)** by [davila7](https://github.com/davila7) `MIT` - 项目模板集合

@@ -23611,6 +23611,36 @@
         "flutter",
         "llm"
       ]
+    },
+    {
+      "ID": "client-e7fddebd",
+      "DisplayName": "Intercepting Claude Code CLI: telemetry, .gitignore bypass, and secret reads",
+      "DisplayName_ZH": "Intercepting Claude Code CLI: telemetry, .gitignore bypass, and secret reads",
+      "Category": "alternative-clients",
+      "SubCategory": "general",
+      "PrimaryLink": "https://gist.github.com/vseplet/f82928d6bcca631ddfe76744d9137a9e",
+      "SecondaryLink": "",
+      "Author": "vseplet",
+      "AuthorProfile": "",
+      "IsActive": "TRUE",
+      "DateAdded": "2027/01/02",
+      "LastModified": "2027/01/02",
+      "LastChecked": "2027/01/02",
+      "License": "",
+      "Description": "<p>Article URL: <a href=\"https://gist.github.com/vseplet/f82928d6bcca631ddfe76744d9137a9e\">https://gist.github.com/vseplet/f82928d6bcca631ddfe76744d9137a9e</a></p>\n<p>Comments URL: <a href=\"https:/...",
+      "Description_ZH": "",
+      "Tags_ZH": "",
+      "IsPinned": "FALSE",
+      "Section": "community",
+      "_source": "rss",
+      "_source_crawler": "RSS",
+      "_discovered_at": "2027-01-02T10:03:11.833574",
+      "_status": "pending",
+      "_relevance_score": 50,
+      "_source_score": 0,
+      "_rss_feed": "Hacker News Claude",
+      "_original_link": "https://gist.github.com/vseplet/f82928d6bcca631ddfe76744d9137a9e",
+      "_published": "Tue, 29 Dec 2026 16:42:38 +0000"
     }
   ]
 }
